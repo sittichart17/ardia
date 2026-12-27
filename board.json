@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-27T23:25:36.284Z",
+ "defaultBranch": "main",
+ "mainSha": "b7aa34a59099412b8de62f7580550e84cc366b31",
+ "autoMergeAllowed": false,
+ "prs": [],
+ "actions": [
+  {
+   "action": "build-windows-app"
+  }
+ ],
+ "state": {
+  "stalled": {},
+  "jsonTried": {},
+  "visualByHead": {},
+  "uiSurfaceByHead": {},
+  "examinedRuns": [],
+  "windowsAppBuildAt": "2026-12-27T23:25:36.284Z",
+  "reads": {}
+ }
+}
